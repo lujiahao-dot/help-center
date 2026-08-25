@@ -1,0 +1,46 @@
+{
+  "$schema": "https://mintlify.com/schema.json",
+  "name": "帮助中心",
+  "description": "广州广帆帮助中心 - 产品文档与使用指南",
+  "favicon": "/favicon.png",
+  "colors": {
+    "primary": "#0070f3",
+    "light": "#e6f0ff",
+    "dark": "#003e80"
+  },
+  "topbarLinks": [
+    {
+      "name": "官网",
+      "url": "https://www.hklspower.com"
+    }
+  ],
+  "topbarCtaButton": {
+    "name": "联系我们",
+    "url": "mailto:lujiahao@hklspower.com"
+  },
+  "anchors": [
+    {
+      "name": "快速开始",
+      "icon": "rocket",
+      "url": "quickstart"
+    },
+    {
+      "name": "常见问题",
+      "icon": "question",
+      "url": "faq"
+    }
+  ],
+  "navigation": [
+    {
+      "group": "入门指南",
+      "pages": ["index", "quickstart"]
+    },
+    {
+      "group": "帮助与支持",
+      "pages": ["faq", "contact"]
+    }
+  ],
+  "footerSocials": {
+    "website": "https://www.hklspower.com"
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "$schema": "https://mintlify.com/docs.json",
+  "theme": "mint",
+  "name": "帮助中心",
+  "colors": {
+    "primary": "#0070f3",
+    "light": "#e6f0ff",
+    "dark": "#003e80"
+  },
+  "favicon": "/favicon.png",
+  "navigation": {
+    "anchors": [
+      {
+        "anchor": "Documentation",
+        "icon": "book-open",
+        "groups": [
+          {
+            "group": "入门指南",
+            "pages": [
+              "index"
+            ]
+          },
+          {
+            "group": "帮助与支持",
+            "pages": [
+              "contact"
+            ]
+          }
+        ]
+      },
+      {
+        "anchor": "快速开始",
+        "icon": "rocket",
+        "groups": [
+          {
+            "group": "入门指南",
+            "pages": [
+              "quickstart"
+            ]
+          }
+        ]
+      },
+      {
+        "anchor": "常见问题",
+        "icon": "question",
+        "groups": [
+          {
+            "group": "帮助与支持",
+            "pages": [
+              "faq"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "navbar": {
+    "links": [
+      {
+        "label": "官网",
+        "href": "https://www.hklspower.com"
+      }
+    ],
+    "primary": {
+      "type": "button",
+      "label": "联系我们",
+      "href": "mailto:lujiahao@hklspower.com"
+    }
+  },
+  "footer": {
+    "socials": {
+      "website": "https://www.hklspower.com"
+    }
+  }
+}
